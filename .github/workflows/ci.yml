@@ -8,7 +8,7 @@
 
 on:
   push:
-    branche: ['main']
+    branches: ['main']
 
 # Jobs
 jobs:
