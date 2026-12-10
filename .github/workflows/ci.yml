@@ -26,5 +26,8 @@ jobs:
   test_api:
     runs-on: ubuntu-slim
     steps:
+      # 1. récupérer le projet
+      - uses: actions/checkout@v4 # Action pour aller chercher le projet et le mettre dans le runner
+      # 2. puis lancer les tests
       - name: test api endpoint
         run: node test.js
