@@ -1,0 +1,24 @@
+{
+  "name": "ci-cd_project",
+  "version": "1.0.0",
+  "description": "",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/styles2006-del/CI-CD_PROJECT.git"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "module",
+  "bugs": {
+    "url": "https://github.com/styles2006-del/CI-CD_PROJECT/issues"
+  },
+  "homepage": "https://github.com/styles2006-del/CI-CD_PROJECT#readme",
+  "dependencies": {
+    "express": "^5.3.0"
+  }
+}
