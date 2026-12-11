@@ -51,4 +51,4 @@ jobs:
           password: ${{ secrets.DOCKER_HUB_PASSWORD }}
 
       - name: Pousser l'image sur docker hub
-        run: docker push api:v1
+        run: docker push dieudonne7/api:v1
