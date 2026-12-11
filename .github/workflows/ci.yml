@@ -42,7 +42,7 @@ jobs:
         run: docker build --check .
 
       - name: construire l'image docker
-        run: docker build -t dieudonne/api:v1 .
+        run: docker build -t dieudonne7/api:v1 .
 
       - name: se connecter à docker hub
         uses: docker/login-action@v4
